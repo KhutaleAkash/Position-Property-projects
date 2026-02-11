@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion Banner</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, #ffd56a, #ffc3a0);
+}
+
+.wrapper {
+    position: relative;
+    width: 900px;
+    height: 500px;
+}
+
+.card {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 650px;
+    height: 350px;
+    background: #f4f4f4;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    padding: 40px;
+}
+
+.card-text h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.card-text button {
+    padding: 12px 25px;
+    background: orange;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.model {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 450px;
+    z-index: 2;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="card">
+        <div class="card-text">
+            <h1>It’s time to stand<br>out from the<br>crowd.</h1>
+            <button>New Collection</button>
+        </div>
+    </div>
+
+    <img src="model.jpg" class="model" alt="model">
+
+</div>
+
+</body>
+</html>
